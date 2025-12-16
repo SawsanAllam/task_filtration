@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+.active {
+    border-bottom: 2px solid rgb(5, 108, 5);
+    padding-bottom: 15px;
+    color: brown;
+    
+}
